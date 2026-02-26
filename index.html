@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAVIMED – Equipamentos Médicos</title>
+  <meta name="description" content="Davimed Equipamentos Médicos – Especialistas em endoscopia, videocirurgia e manutenção de equipamentos hospitalares. Fujinon, Olympus e Pentax." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-plus"></i></span>
+        <div class="logo-text">
+          <span class="logo-main">DAVIMED</span>
+          <span class="logo-sub">Equipamentos Médicos</span>
+        </div>
+      </a>
+      <nav class="nav-desktop">
+        <a href="#sobre">Sobre Nós</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#equipamentos">Equipamentos</a>
+        <a href="#assistencia">Assistência Técnica</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+557130185959" class="btn-phone"><i class="fa-solid fa-phone"></i> (71) 3018-5959</a>
+        <a href="#contato" class="btn-primary">Solicitar Orçamento</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Menu Mobile -->
+    <nav class="nav-mobile" id="navMobile">
+      <a href="#sobre" onclick="closeMenu()">Sobre Nós</a>
+      <a href="#especialidades" onclick="closeMenu()">Especialidades</a>
+      <a href="#equipamentos" onclick="closeMenu()">Equipamentos</a>
+      <a href="#assistencia" onclick="closeMenu()">Assistência Técnica</a>
+      <a href="#contato" onclick="closeMenu()">Contato</a>
+      <a href="tel:+557130185959" class="btn-phone-mobile"><i class="fa-solid fa-phone"></i> (71) 3018-5959</a>
+      <a href="#contato" class="btn-primary-mobile" onclick="closeMenu()">Solicitar Orçamento</a>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i> 10 Anos de Experiência</div>
+      <h1>Os Melhores Equipamentos de <span class="highlight">Endoscopia</span> do Brasil</h1>
+      <p class="hero-sub">Fujinon &nbsp;|&nbsp; Olympus &nbsp;|&nbsp; Pentax</p>
+      <p class="hero-desc">Soluções completas para endoscopia, videocirurgia e manutenção de equipamentos hospitalares com qualidade e confiança.</p>
+      <div class="hero-btns">
+        <a href="#contato" class="btn-primary btn-lg"><i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento</a>
+        <a href="tel:+557130185959" class="btn-outline btn-lg"><i class="fa-solid fa-phone"></i> Ligar Agora</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>10+</strong><span>Anos no Mercado</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>3</strong><span>Grandes Marcas</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>90 dias</strong><span>Garantia nos Serviços</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="images/hero-equipment.jpg" alt="Equipamentos de Endoscopia" />
+    </div>
+  </section>
+
+  <!-- ========== SOBRE NÓS ========== -->
+  <section id="sobre" class="section sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-image">
+        <img src="images/gastroscope.jpg" alt="Gastroscópio Davimed" />
+        <div class="sobre-badge-float">
+          <i class="fa-solid fa-award"></i>
+          <span>Empresa Certificada</span>
+        </div>
+      </div>
+      <div class="sobre-text">
+        <span class="section-tag">Quem Somos</span>
+        <h2>Referência em Equipamentos Médicos para Endoscopia</h2>
+        <p>A <strong>Davimed Equipamentos Médicos</strong> é uma empresa com mais de 10 anos de experiência, especializada em soluções para endoscopia, videocirurgia e manutenção de equipamentos hospitalares.</p>
+        <p>Nossa missão é atender clientes e parceiros com <strong>eficiência, rapidez e qualidade</strong>, garantindo segurança e confiança através de equipamentos de alta tecnologia. Nossa equipe está sempre atualizada com as últimas tendências do setor.</p>
+        <p>Nosso compromisso é oferecer o <strong>melhor custo-benefício</strong>, assegurando que você tenha acesso aos equipamentos mais avançados e ao suporte técnico mais qualificado do mercado.</p>
+        <a href="#contato" class="btn-primary">Fale com um Especialista</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ESPECIALIDADES ========== -->
+  <section id="especialidades" class="section especialidades">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">O Que Fazemos</span>
+        <h2>Nossas Especialidades</h2>
+        <p>Seja qual for sua necessidade, temos a solução certa para você</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Venda e Assistência de Equipamentos</h3>
+          <p>Trabalhamos com os principais fornecedores do mercado para garantir os melhores produtos e serviços de endoscopia.</p>
+        </div>
+        <div class="card card-featured">
+          <div class="card-icon"><i class="fa-solid fa-microscope"></i></div>
+          <h3>Equipamentos Diversos para Endoscopia</h3>
+          <p>Sistemas completos, monitores, processadoras HD, processadoras analógicas, gastroscópios, colonoscópios e duodenoscópios disponíveis.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fa-solid fa-tag"></i></div>
+          <h3>Preços Imbatíveis e Condições Flexíveis</h3>
+          <p>Equipamentos seminovos revisados, oferecidos com preços acessíveis e opções de pagamento facilitadas.</p>
+        </div>
+      </div>
+      <div class="cta-center">
+        <a href="#contato" class="btn-primary btn-lg"><i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento pelo WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EQUIPAMENTOS ========== -->
+  <section id="equipamentos" class="section equipamentos">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag-light">Catálogo</span>
+        <h2>Todos os Tipos de Equipamentos para Endoscopia</h2>
+        <p>Trabalhamos com as três maiores marcas do mercado mundial</p>
+      </div>
+      <div class="brands-tabs">
+        <button class="tab-btn active" data-tab="fujinon">FUJINON</button>
+        <button class="tab-btn" data-tab="olympus">OLYMPUS</button>
+        <button class="tab-btn" data-tab="pentax">PENTAX</button>
+      </div>
+      <div class="tab-content active" id="tab-fujinon">
+        <div class="models-grid">
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Gastroscópios</h4>
+            <ul>
+              <li>EG-2400</li><li>EG-2900</li><li>EG-2730</li><li>EG-3430</li>
+              <li>EG-3490K</li><li>EG-2790K</li><li>EG-2990i</li><li>EG-3870UTK</li>
+              <li>EG-3270UK</li><li>EG-3890TK</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Colonoscópios</h4>
+            <ul>
+              <li>EC-3400L</li><li>EC-3800L</li><li>EC-3870LK</li><li>EC-3870FK</li>
+              <li>EC-3890Li</li><li>EC-3490Ti</li><li>EC-3890Fi</li><li>EC-3890LZi</li>
+              <li>EC-3890LK</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Duodenoscópios</h4>
+            <ul>
+              <li>ED-2400</li><li>ED-3430TK</li><li>ED-3470TK</li><li>ED-3490TK</li>
+              <li>ED34-i10T</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Broncoscópios / Outros</h4>
+            <ul>
+              <li>EB-1570K</li><li>EB-1970K</li><li>EB-1830T</li><li>EB-1990i</li>
+              <li>EB-530H</li><li>EB-530T</li><li>EB-1970UK</li>
+              <li>EI-3400</li><li>EI-3800</li><li>EI-3870TK</li><li>EI-530B</li>
+              <li>VNL-107</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-olympus">
+        <div class="models-grid">
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Gastroscópios</h4>
+            <ul>
+              <li>GIF-Q100</li><li>GIF-Q140</li><li>GIF-XP140</li><li>GIF-1T140</li>
+              <li>GIF-Q160</li><li>GIF-XP160</li><li>GIF-2T160</li><li>GIF-H180</li>
+              <li>GIF-H190</li><li>GIF-XP190N</li><li>GIF-1TH190</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Colonoscópios</h4>
+            <ul>
+              <li>CF-100L</li><li>CF-Q140L</li><li>CF-Q160L</li><li>CF-140L</li>
+              <li>CF-160AL</li><li>CF-H180AL</li><li>CF-HQ190L</li><li>CF-HQ190I</li>
+              <li>CF-HQ190ZL</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Duodenoscópios</h4>
+            <ul>
+              <li>TJF-100</li><li>TJF-130</li><li>TJF-140</li><li>TJF-160</li>
+              <li>TJF-Q180V</li><li>TJF-Q190V</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Broncoscópios / Outros</h4>
+            <ul>
+              <li>BF-1T20</li><li>BF-P40</li><li>BF-1T140</li><li>BF-1T160</li>
+              <li>BF-Q160</li><li>BF-Q180</li><li>BF-UC190F</li><li>BF-H190</li>
+              <li>SIF-10</li><li>SIF-100</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="tab-content" id="tab-pentax">
+        <div class="models-grid">
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Gastroscópios</h4>
+            <ul>
+              <li>EG-2400</li><li>EG-2900</li><li>EG-2730</li><li>EG-3430</li>
+              <li>EG-3490K</li><li>EG-2790K</li><li>EG-2990i</li><li>EG-3870UTK</li>
+              <li>EG-3270UK</li><li>EG-3890TK</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Colonoscópios</h4>
+            <ul>
+              <li>EC-3400L</li><li>EC-3800L</li><li>EC-3870LK</li><li>EC-3870FK</li>
+              <li>EC-3890Li</li><li>EC-3490Ti</li><li>EC-3890Fi</li><li>EC-3890LZi</li>
+              <li>EC-3890LK</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Duodenoscópios</h4>
+            <ul>
+              <li>ED-2400</li><li>ED-3430TK</li><li>ED-3470TK</li><li>ED-3490TK</li>
+              <li>ED34-i10T</li><li>ED-3470TK</li>
+            </ul>
+          </div>
+          <div class="model-group">
+            <h4><i class="fa-solid fa-circle-dot"></i> Broncoscópios / Outros</h4>
+            <ul>
+              <li>EB-1570K</li><li>EB-1970K</li><li>EB-1830T</li><li>EB-1990i</li>
+              <li>EB-530H</li><li>EB-530T</li><li>EB-1970UK</li>
+              <li>EI-3400</li><li>EI-3800</li><li>EI-3870TK</li><li>EI-530B</li>
+              <li>VNL-107</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="cta-center" style="margin-top:2.5rem;">
+        <a href="#contato" class="btn-white btn-lg"><i class="fa-brands fa-whatsapp"></i> Consultar Disponibilidade</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ASSISTÊNCIA TÉCNICA ========== -->
+  <section id="assistencia" class="section assistencia">
+    <div class="container assistencia-grid">
+      <div class="assistencia-text">
+        <span class="section-tag">Manutenção</span>
+        <h2>Assistência Técnica Especializada</h2>
+        <p>Nossa equipe técnica especializada trabalha para otimizar o desempenho, prolongar a vida útil e prevenir problemas futuros dos seus equipamentos.</p>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-check"></i> Desobstrução</li>
+          <li><i class="fa-solid fa-circle-check"></i> Desmontagem e Limpeza dos Equipamentos Eletrônicos</li>
+          <li><i class="fa-solid fa-circle-check"></i> Limpeza e Ajustes dos Tubos e Canais Endoscópicos</li>
+          <li><i class="fa-solid fa-circle-check"></i> Troca dos Anéis de Vedação das Válvulas e Recipientes de Água</li>
+          <li><i class="fa-solid fa-circle-check"></i> Reparação das Micro Câmeras CCD</li>
+          <li><i class="fa-solid fa-circle-check"></i> Reparação Eletrônica de Processadoras de Imagem</li>
+          <li><i class="fa-solid fa-circle-check"></i> Recondicionamento de Ponta Flexível</li>
+          <li><i class="fa-solid fa-circle-check"></i> Reparo do Sistema de Angulação</li>
+        </ul>
+        <div class="guarantee-badge">
+          <i class="fa-solid fa-shield-halved"></i>
+          <div>
+            <strong>Garantia de 90 Dias</strong>
+            <span>em todos os serviços realizados</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn-primary">Solicitar Assistência Técnica</a>
+      </div>
+      <div class="assistencia-image">
+        <img src="images/trolley.jpg" alt="Torre de Endoscopia" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== POR QUE ESCOLHER ========== -->
+  <section class="section porqueescolher">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nossos Diferenciais</span>
+        <h2>Por que Escolher a Davimed?</h2>
+        <p>Conheça os motivos pelos quais somos referência no mercado de equipamentos médicos</p>
+      </div>
+      <div class="diferenciais-grid">
+        <div class="diferencial">
+          <div class="dif-icon"><i class="fa-solid fa-trophy"></i></div>
+          <h3>Experiência e Expertise</h3>
+          <p>Com mais de 10 anos de experiência no mercado, somos especialistas em soluções para endoscopia, videocirurgia e manutenção de equipamentos hospitalares.</p>
+        </div>
+        <div class="diferencial">
+          <div class="dif-icon"><i class="fa-solid fa-star"></i></div>
+          <h3>Qualidade Garantida</h3>
+          <p>Trabalhamos com os melhores fabricantes e garantimos que todos os nossos equipamentos são de alta qualidade e tecnologia avançada.</p>
+        </div>
+        <div class="diferencial">
+          <div class="dif-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>Suporte Técnico Especializado</h3>
+          <p>Nossa equipe de técnicos qualificados está sempre disponível para fornecer suporte e manutenção, assegurando que seus equipamentos funcionem perfeitamente.</p>
+        </div>
+        <div class="diferencial">
+          <div class="dif-icon"><i class="fa-solid fa-coins"></i></div>
+          <h3>Melhor Custo-Benefício</h3>
+          <p>Oferecemos condições de pagamento flexíveis e preços competitivos, garantindo o melhor custo-benefício para nossos clientes.</p>
+        </div>
+        <div class="diferencial">
+          <div class="dif-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Entrega Rápida e Segura</h3>
+          <p>Garantimos a entrega rápida e segura dos equipamentos, atendendo clientes em todo o Brasil.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PARCEIROS ========== -->
+  <section class="section parceiros">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Confiança</span>
+        <h2>Empresas que Confiam em Nosso Trabalho</h2>
+      </div>
+      <div class="parceiros-logos">
+        <div class="parceiro-item">
+          <div class="parceiro-placeholder"><i class="fa-solid fa-hospital"></i><span>Unimed</span></div>
+        </div>
+        <div class="parceiro-item">
+          <div class="parceiro-placeholder"><i class="fa-solid fa-hospital"></i><span>Promédica</span></div>
+        </div>
+        <div class="parceiro-item">
+          <div class="parceiro-placeholder"><i class="fa-solid fa-heart-pulse"></i><span>Hospital Cárdio Pulmonar</span></div>
+        </div>
+        <div class="parceiro-item">
+          <div class="parceiro-placeholder"><i class="fa-solid fa-hospital"></i><span>HJV – Hospital Jorge Valente</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTATO ========== -->
+  <section id="contato" class="section contato">
+    <div class="container contato-grid">
+      <div class="contato-info">
+        <span class="section-tag-light">Fale Conosco</span>
+        <h2>Entre em Contato</h2>
+        <p>Estamos prontos para atender você. Solicite um orçamento ou tire suas dúvidas.</p>
+        <div class="info-items">
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Telefone</strong>
+              <a href="tel:+557130185959">(71) 3018-5959</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/5571996210540" target="_blank">(71) 99621-0540</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>E-mail</strong>
+              <a href="mailto:atendimento@davimed.med.br">atendimento@davimed.med.br</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Endereço</strong>
+              <span>R. Prof. Rômulo Almeida, 21 – Acupe de Brotas<br>Salvador – BA, 40290-030</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/5571996210540" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="contato-form-wrap">
+        <form class="contato-form" id="contactForm" onsubmit="handleSubmit(event)">
+          <h3>Solicite um Orçamento</h3>
+          <div class="form-group">
+            <label for="nome">Nome Completo *</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp *</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="(71) 99999-9999" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="assunto">Assunto / Mensagem *</label>
+            <textarea id="assunto" name="assunto" rows="5" placeholder="Descreva o equipamento ou serviço que você precisa..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full"><i class="fa-brands fa-whatsapp"></i> Enviar Mensagem</button>
+          <p class="form-note">* Campos obrigatórios. Entraremos em contato em até 24 horas.</p>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none;">
+          <i class="fa-solid fa-circle-check"></i>
+          <h3>Mensagem Enviada!</h3>
+          <p>Obrigado pelo contato. Nossa equipe retornará em breve.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Mapa -->
+    <div class="mapa-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.9!2d-38.5200!3d-12.9700!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71619e4b1f2e7b1%3A0x0!2sR.+Prof.+R%C3%B4mulo+Almeida%2C+21+-+Acupe+de+Brotas%2C+Salvador+-+BA%2C+40290-030%2C+Brasil!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade" title="Localização Davimed">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo logo-footer">
+          <span class="logo-icon"><i class="fa-solid fa-plus"></i></span>
+          <div class="logo-text">
+            <span class="logo-main">DAVIMED</span>
+            <span class="logo-sub">Equipamentos Médicos</span>
+          </div>
+        </a>
+        <p>Especialistas em endoscopia, videocirurgia e manutenção de equipamentos hospitalares há mais de 10 anos.</p>
+        <p class="cnpj">CNPJ: 11.438.269/0001-70</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre Nós</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#equipamentos">Equipamentos</a></li>
+          <li><a href="#assistencia">Assistência Técnica</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:+557130185959">(71) 3018-5959</a></p>
+        <p><i class="fa-brands fa-whatsapp"></i> <a href="https://wa.me/5571996210540">(71) 99621-0540</a></p>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:atendimento@davimed.med.br">atendimento@davimed.med.br</a></p>
+        <p><i class="fa-solid fa-location-dot"></i> R. Prof. Rômulo Almeida, 21<br>Acupe de Brotas, Salvador – BA</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Davimed Equipamentos Médicos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante WhatsApp -->
+  <a href="https://wa.me/5571996210540" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Botão voltar ao topo -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
